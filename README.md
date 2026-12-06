@@ -1,4 +1,4 @@
-### Hi, I'm Ankit Kumar Jha — Co-founder @NexCompute
+### Hi, I'm Ankit Kumar Jha — founder @NexCompute
 Building an **AI Compute Control Plane** to automate CUDA-to-AMD/Intel migration, numerical correctness checks, and cost-per-token benchmarking inside CI/CD.
 
 #### Key Engineering Proof:
